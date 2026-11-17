@@ -25,6 +25,40 @@ export type Release = {
 // Newest first.
 export const releases: Release[] = [
   {
+    id: '2026-11-16',
+    date: '2026-11-16',
+    version: '4.27.15',
+    status: 'testing',
+    items: [
+      "Neu: Der Subunternehmer-Vertrag gilt für einen bestimmten Kunden — er nennt den Kunden des Auftrags und wird pro Sub und Kunde einmal unterzeichnet. Neue Platzhalter {Kunde}, {KundeAdresse} und {KundeOrt} unter Einstellungen → Team.",
+      "Verbessert: Fotos per QR-Code — PDR Kalk bietet dem Handy keine VPN-Adresse mehr an, die es sich von einer früheren Sitzung gemerkt hat. Das Fenster «Kein Kontakt vom Handy» hat neu «Erneut versuchen», nennt die verwendete Adresse und weist auf ein aktives VPN hin.",
+      "Verbessert: Das Komplettbackup meldet bereits bekannte fehlende Fotos nicht mehr bei jeder Sicherung als Warnung — die Meldung ist nur noch orange, wenn ein weiteres Foto fehlt. Die Liste der fehlenden Fotos lässt sich direkt aus der Meldung öffnen.",
+      "Verbessert: Bei grossen Datenbeständen ist die Dokumentenliste nach dem Speichern, nach einem Statuswechsel und nach «Rechnung erstellen» schneller wieder bereit.",
+      "Verbessert: «Rechnung erstellen» ist bei grossen Datenbeständen schneller — die Prüfung auf weitere Geräte liest nicht mehr vor jeder Rechnung alle Rapporte und Rechnungen.",
+    ],
+    itemsEn: [
+      "New: The subcontractor agreement applies to one specific customer — it names the customer of the job and is signed once per sub and customer. New placeholders {Customer}, {CustomerAddress} and {CustomerCity} under Settings → Team.",
+      "Improved: Photos by QR code — PDR Kalk no longer offers the phone a VPN address it remembered from an earlier session. The “No contact from phone” window now has “Try again”, names the address in use and points out an active VPN.",
+      "Improved: The full backup no longer reports already known missing photos as a warning on every run — the message only turns orange when another photo is missing. The list of missing photos opens directly from the message.",
+      "Improved: With large data sets, the document list is ready again sooner after saving, after a status change and after “Create Invoice”.",
+      "Improved: “Create Invoice” is faster with large data sets — the check for other devices no longer reads every report and invoice before each invoice.",
+    ],
+    itemsFr: [
+      "Nouveau : le contrat de sous-traitance vaut pour un client précis — il nomme le client de la mission et est signé une fois par sous-traitant et par client. Nouvelles variables {Kunde}, {KundeAdresse} et {KundeOrt} sous Réglages → Équipe.",
+      "Amélioré : photos par code QR — PDR Kalk ne propose plus au mobile une adresse VPN mémorisée lors d'une session précédente. La fenêtre «Aucun contact du mobile» propose désormais «Réessayer», indique l'adresse utilisée et signale un VPN actif.",
+      "Amélioré : la sauvegarde complète ne signale plus à chaque fois comme avertissement les photos manquantes déjà connues — le message n'est orange que si une autre photo manque. La liste des photos manquantes s'ouvre directement depuis le message.",
+      "Amélioré : avec de gros volumes de données, la liste des documents est de nouveau prête plus rapidement après l'enregistrement, après un changement de statut et après «Créer la facture».",
+      "Amélioré : «Créer la facture» est plus rapide avec de gros volumes de données — la vérification d'autres appareils ne lit plus tous les rapports et toutes les factures avant chaque facture.",
+    ],
+    itemsIt: [
+      "Novità: il contratto di subappalto vale per un cliente preciso — nomina il cliente dell'incarico e viene firmato una volta per sub e cliente. Nuovi segnaposto {Kunde}, {KundeAdresse} e {KundeOrt} in Impostazioni → Team.",
+      "Migliorato: foto tramite codice QR — PDR Kalk non offre più al cellulare un indirizzo VPN memorizzato in una sessione precedente. La finestra «Nessun contatto dal cellulare» ha ora «Riprova», indica l'indirizzo usato e segnala una VPN attiva.",
+      "Migliorato: il backup completo non segnala più come avviso a ogni salvataggio le foto mancanti già note — il messaggio è arancione solo se manca un'altra foto. L'elenco delle foto mancanti si apre direttamente dal messaggio.",
+      "Migliorato: con grandi quantità di dati, l'elenco dei documenti è di nuovo pronto più rapidamente dopo il salvataggio, dopo un cambio di stato e dopo «Crea fattura».",
+      "Migliorato: «Crea fattura» è più veloce con grandi quantità di dati — il controllo di altri dispositivi non legge più tutti i rapporti e tutte le fatture prima di ogni fattura.",
+    ],
+  },
+  {
     id: '2026-11-14',
     date: '2026-11-14',
     version: '4.27.14',
