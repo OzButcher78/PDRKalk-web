@@ -1678,7 +1678,7 @@
     "metaTitle": "Datenschutz — PDR Kalk",
     "metaDescription": "Datenschutzerklärung von PDR Kalk: welche Personendaten beim Besuch der Website, bei Anfragen und Bestellungen sowie in der Software bearbeitet werden, wofür und wie lange.",
     "title": "Datenschutzerklärung",
-    "lastUpdated": "Stand: 14. November 2026",
+    "lastUpdated": "Stand: 7. Dezember 2026",
     "intro": "Diese Datenschutzerklärung beschreibt, welche Personendaten wir bearbeiten, wenn Sie die Website pdrkalk.ch besuchen, uns kontaktieren, eine Lizenz bestellen oder die Software PDR Kalk nutzen. PDR Kalk verarbeitet Ihre Geschäfts-, Kunden- und Rechnungsdaten lokal; sie werden nicht an uns übermittelt.",
     "sections": [
       {
@@ -1839,7 +1839,7 @@
               "Verkürzte IP-Adresse (IPv4 /24, IPv6 /48 — z. B. 203.0.113.0/24 statt 203.0.113.42)",
               "Betriebssystem-Hauptversion (z. B. «Windows 11» oder «Android 14» — keine detaillierten User-Agent-Daten)",
               "Zeitstempel der Aktivierung",
-              "Nach der anschliessenden Region-Auswahl: die gewählte Region (CH, DE oder AT)"
+              "Nach der anschliessenden Region-Auswahl: die gewählte Region als Länderkürzel (zum Beispiel CH, DE oder AT)"
             ]
           },
           {

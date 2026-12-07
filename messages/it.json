@@ -1678,7 +1678,7 @@
     "metaTitle": "Privacy — PDR Kalk",
     "metaDescription": "Informativa sulla privacy di PDR Kalk: quali dati personali vengono trattati durante la visita del sito, per richieste e ordini e nell'uso del software, perché e per quanto tempo.",
     "title": "Informativa sulla privacy",
-    "lastUpdated": "Ultimo aggiornamento: 14 novembre 2026",
+    "lastUpdated": "Ultimo aggiornamento: 7 dicembre 2026",
     "intro": "La presente informativa descrive quali dati personali trattiamo quando visitate pdrkalk.ch, ci contattate, ordinate una licenza o utilizzate il software PDR Kalk. PDR Kalk elabora i vostri dati aziendali, dei clienti e di fatturazione in locale; non ci vengono trasmessi.",
     "sections": [
       {
@@ -1839,7 +1839,7 @@
               "Un indirizzo IP troncato (IPv4 /24, IPv6 /48 — ad es. 203.0.113.0/24 invece di 203.0.113.42)",
               "Versione principale del sistema operativo (ad es. «Windows 11» o «Android 14» — nessun dato user-agent dettagliato)",
               "Marca temporale dell'attivazione",
-              "Dopo la successiva selezione della regione: la regione scelta (CH, DE o AT)"
+              "Dopo la successiva selezione della regione: la regione scelta, come codice paese (ad esempio CH, DE o AT)"
             ]
           },
           {

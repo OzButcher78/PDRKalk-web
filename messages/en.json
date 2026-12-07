@@ -1678,7 +1678,7 @@
     "metaTitle": "Privacy | PDR Kalk",
     "metaDescription": "PDR Kalk privacy notice: which personal data is processed when you visit the website, send an enquiry, order a licence or use the software, why, and for how long.",
     "title": "Privacy notice",
-    "lastUpdated": "Last updated: 14 November 2026",
+    "lastUpdated": "Last updated: 7 December 2026",
     "intro": "This privacy notice describes which personal data we process when you visit pdrkalk.ch, contact us, order a licence or use the PDR Kalk software. PDR Kalk processes your business, customer and invoice data locally; it is not transmitted to us.",
     "sections": [
       {
@@ -1839,7 +1839,7 @@
               "A truncated IP address (IPv4 /24, IPv6 /48 — e.g. 203.0.113.0/24 instead of 203.0.113.42)",
               "Operating system major version (e.g. “Windows 11” or “Android 14” — no detailed user-agent data)",
               "Timestamp of the activation",
-              "After the subsequent region selection: the chosen region (CH, DE or AT)"
+              "After the subsequent region selection: the chosen region as a country code (for example CH, DE or AT)"
             ]
           },
           {
