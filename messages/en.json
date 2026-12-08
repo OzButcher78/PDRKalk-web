@@ -122,8 +122,8 @@
   },
   "demo": {
     "eyebrow": "Demo",
-    "title": "PDR Kalk in 3 minutes",
-    "lead": "A short run through the whole workflow — from recording the hail damage to the finished invoice.",
+    "title": "The basics of PDR Kalk in 10 minutes",
+    "lead": "A run through the whole workflow — from recording the hail damage to the finished invoice.",
     "points": [
       "Record hail damage and estimate it live",
       "Report and estimate as a PDF",

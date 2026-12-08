@@ -122,8 +122,8 @@
   },
   "demo": {
     "eyebrow": "Démo",
-    "title": "PDR Kalk en 3 minutes",
-    "lead": "Un parcours rapide du déroulement complet — du dommage de grêle saisi jusqu'à la facture terminée.",
+    "title": "Les fonctions de base de PDR Kalk en 10 minutes",
+    "lead": "Un parcours du déroulement complet — du dommage de grêle saisi jusqu'à la facture terminée.",
     "points": [
       "Saisir un dommage de grêle et le calculer en direct",
       "Rapport et devis en PDF",
