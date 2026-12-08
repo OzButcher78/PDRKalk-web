@@ -53,7 +53,7 @@ export const APP_LANGUAGES = ['de', 'fr', 'it', 'en', 'nl', 'pt', 'es'] as const
 export const TRIAL_DAYS = 30;
 export const PRICE_CHF = 550;
 /** EU companies with a valid VAT ID pay this flat, without VAT — not a conversion. */
-export const PRICE_EUR = 580;
+export const PRICE_EUR = 590;
 export const PRICE_AUD = 590;
 
 /**
@@ -71,7 +71,7 @@ export const PAYMENT_TERM_DAYS = 14;
  * or the `terms` namespace changes in any message file, then run
  * `npm run terms:pdf`.
  */
-export const TERMS_VERSION = '2026-11-14';
+export const TERMS_VERSION = '2026-12-08';
 
 /** The full terms page, relative to the page home (/de/terms/, /au/terms/). */
 export const TERMS_PATH = 'terms/';
