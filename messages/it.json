@@ -1678,7 +1678,7 @@
     "metaTitle": "Privacy — PDR Kalk",
     "metaDescription": "Informativa sulla privacy di PDR Kalk: quali dati personali vengono trattati durante la visita del sito, per richieste e ordini e nell'uso del software, perché e per quanto tempo.",
     "title": "Informativa sulla privacy",
-    "lastUpdated": "Ultimo aggiornamento: 7 dicembre 2026",
+    "lastUpdated": "Ultimo aggiornamento: 12 dicembre 2026",
     "intro": "La presente informativa descrive quali dati personali trattiamo quando visitate pdrkalk.ch, ci contattate, ordinate una licenza o utilizzate il software PDR Kalk. PDR Kalk elabora i vostri dati aziendali, dei clienti e di fatturazione in locale; non ci vengono trasmessi.",
     "sections": [
       {
@@ -1752,6 +1752,7 @@
         "blocks": [
           "Questo sito non utilizza strumenti di analisi o di marketing e non imposta cookie di tracciamento. Il comportamento dei visitatori non viene analizzato a fini pubblicitari.",
           "Caratteri, immagini e script vengono caricati dal nostro sito. La semplice visita delle pagine non apre alcuna connessione verso terzi per caratteri, mappe o reti sociali.",
+          "Per proteggere il sito dagli accessi automatizzati (bot), il nostro fornitore di hosting Cloudflare aggiunge alle pagine un piccolo script di controllo (rilevamento JavaScript, caricato dal nostro dominio sotto /cdn-cgi/challenge-platform/). Lo script verifica nel browser alcune caratteristiche tecniche, ad esempio se JavaScript viene eseguito e se il browser si comporta come un browser usato da una persona, e trasmette il risultato a Cloudflare. A tal fine Cloudflare può impostare il cookie tecnicamente necessario «cf_clearance». Lo script serve esclusivamente alla sicurezza del sito, non all'analisi né alla pubblicità; non ne ricaviamo profili dei visitatori. Base giuridica, nella misura in cui si applica il GDPR: il nostro legittimo interesse a un sito sicuro e funzionante (art. 6 par. 1 lett. f GDPR).",
           "Noi non impostiamo alcun cookie. Se il nostro fornitore di hosting imposta cookie tecnicamente necessari per proteggersi dagli attacchi, questi servono esclusivamente alla sicurezza e al funzionamento del sito."
         ]
       },

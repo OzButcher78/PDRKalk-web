@@ -1678,7 +1678,7 @@
     "metaTitle": "Confidentialité — PDR Kalk",
     "metaDescription": "Déclaration de confidentialité de PDR Kalk : quelles données personnelles sont traitées lors de la visite du site, d'une demande, d'une commande ou de l'utilisation du logiciel, dans quel but et pendant combien de temps.",
     "title": "Déclaration de confidentialité",
-    "lastUpdated": "Dernière mise à jour : 7 décembre 2026",
+    "lastUpdated": "Dernière mise à jour : 12 décembre 2026",
     "intro": "La présente déclaration décrit les données personnelles que nous traitons lorsque vous visitez pdrkalk.ch, nous contactez, commandez une licence ou utilisez le logiciel PDR Kalk. PDR Kalk traite vos données commerciales, de clients et de facturation localement ; elles ne nous sont pas transmises.",
     "sections": [
       {
@@ -1752,6 +1752,7 @@
         "blocks": [
           "Ce site n'utilise aucun outil d'analyse ou de marketing et ne dépose aucun cookie de suivi. Le comportement des visiteurs n'est pas analysé à des fins publicitaires.",
           "Les polices, les images et les scripts sont chargés depuis notre propre site. La simple visite des pages n'établit aucune connexion avec des tiers pour des polices, des cartes ou des réseaux sociaux.",
+          "Pour protéger le site contre les accès automatisés (bots), notre hébergeur Cloudflare ajoute aux pages un petit script de contrôle (détection JavaScript, chargé depuis notre propre domaine sous /cdn-cgi/challenge-platform/). Il vérifie dans le navigateur des caractéristiques techniques, par exemple si JavaScript s'exécute et si le navigateur se comporte comme un navigateur utilisé par une personne, et transmet le résultat à Cloudflare. Cloudflare peut à cette fin déposer le cookie techniquement nécessaire « cf_clearance ». Le script sert uniquement à la sécurité du site, non à l'analyse ni à la publicité ; nous n'en tirons aucun profil de visiteur. Base juridique, dans la mesure où le RGPD s'applique : notre intérêt légitime à disposer d'un site sûr et fonctionnel (art. 6, par. 1, let. f RGPD).",
           "Nous ne déposons nous-mêmes aucun cookie. Si notre hébergeur dépose des cookies techniquement nécessaires pour se protéger contre les attaques, ils servent uniquement à la sécurité et au fonctionnement du site."
         ]
       },

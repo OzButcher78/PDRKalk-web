@@ -1678,7 +1678,7 @@
     "metaTitle": "Datenschutz — PDR Kalk",
     "metaDescription": "Datenschutzerklärung von PDR Kalk: welche Personendaten beim Besuch der Website, bei Anfragen und Bestellungen sowie in der Software bearbeitet werden, wofür und wie lange.",
     "title": "Datenschutzerklärung",
-    "lastUpdated": "Stand: 7. Dezember 2026",
+    "lastUpdated": "Stand: 12. Dezember 2026",
     "intro": "Diese Datenschutzerklärung beschreibt, welche Personendaten wir bearbeiten, wenn Sie die Website pdrkalk.ch besuchen, uns kontaktieren, eine Lizenz bestellen oder die Software PDR Kalk nutzen. PDR Kalk verarbeitet Ihre Geschäfts-, Kunden- und Rechnungsdaten lokal; sie werden nicht an uns übermittelt.",
     "sections": [
       {
@@ -1752,6 +1752,7 @@
         "blocks": [
           "Auf dieser Website werden keine Analyse- oder Marketingwerkzeuge eingesetzt und keine Tracking-Cookies gesetzt. Das Verhalten der Besucher wird nicht zu Werbezwecken ausgewertet.",
           "Schriften, Bilder und Skripte werden von unserer eigenen Website geladen. Beim blossen Besuch der Seiten wird keine Verbindung zu Dritten für Schriften, Karten oder soziale Netzwerke aufgebaut.",
+          "Zum Schutz vor automatisierten Zugriffen (Bots) fügt unser Hosting-Anbieter Cloudflare den Seiten ein kleines Prüfskript hinzu (JavaScript-Erkennung, geladen von unserer eigenen Domain unter /cdn-cgi/challenge-platform/). Es prüft im Browser technische Merkmale, etwa ob JavaScript ausgeführt wird und ob sich der Browser wie ein von Menschen bedienter Browser verhält, und übermittelt das Ergebnis an Cloudflare. Dabei kann Cloudflare das technisch notwendige Cookie «cf_clearance» setzen. Das Skript dient ausschliesslich der Sicherheit der Website, nicht der Analyse oder der Werbung; wir erstellen daraus keine Besucherprofile. Rechtsgrundlage, soweit die DSGVO anwendbar ist: unser berechtigtes Interesse an einer sicheren und funktionsfähigen Website (Art. 6 Abs. 1 lit. f DSGVO).",
           "Wir selbst setzen keine Cookies. Soweit unser Hosting-Anbieter zum Schutz vor Angriffen technisch notwendige Cookies setzt, dienen diese ausschliesslich der Sicherheit und der Funktionsfähigkeit der Website."
         ]
       },

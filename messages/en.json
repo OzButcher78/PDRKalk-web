@@ -1678,7 +1678,7 @@
     "metaTitle": "Privacy | PDR Kalk",
     "metaDescription": "PDR Kalk privacy notice: which personal data is processed when you visit the website, send an enquiry, order a licence or use the software, why, and for how long.",
     "title": "Privacy notice",
-    "lastUpdated": "Last updated: 7 December 2026",
+    "lastUpdated": "Last updated: 12 December 2026",
     "intro": "This privacy notice describes which personal data we process when you visit pdrkalk.ch, contact us, order a licence or use the PDR Kalk software. PDR Kalk processes your business, customer and invoice data locally; it is not transmitted to us.",
     "sections": [
       {
@@ -1752,6 +1752,7 @@
         "blocks": [
           "This website uses no analytics or marketing tools and sets no tracking cookies. Visitor behaviour is not analysed for advertising.",
           "Fonts, images and scripts are loaded from our own website. Simply visiting the pages opens no connection to third parties for fonts, maps or social networks.",
+          "To protect the website against automated access (bots), our hosting provider Cloudflare adds a small check script to the pages (JavaScript detection, loaded from our own domain under /cdn-cgi/challenge-platform/). It checks technical characteristics in the browser, such as whether JavaScript runs and whether the browser behaves like one operated by a person, and sends the result to Cloudflare. Cloudflare may set the technically necessary cookie “cf_clearance” for this. The script serves only the security of the website, not analytics or advertising; we build no visitor profiles from it. Legal basis, where the GDPR applies: our legitimate interest in a secure and working website (Art. 6(1)(f) GDPR).",
           "We set no cookies ourselves. Where our hosting provider sets technically necessary cookies to protect against attacks, they serve only the security and operation of the website."
         ]
       },
