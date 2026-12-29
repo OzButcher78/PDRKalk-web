@@ -12,7 +12,7 @@
     "ai": "Opzionale · IA",
     "windows": "Solo Windows",
     "released": "Pubblicato",
-    "region": "Prima la Svizzera"
+    "region": "Tabelle tariffarie svizzere"
   },
   "nav": {
     "features": "Funzioni",
@@ -233,7 +233,7 @@
     "featured": {
       "badges": [
         "Nuovo nella {version}",
-        "Prima la Svizzera"
+        "Tabelle tariffarie svizzere"
       ],
       "title": "Avete già un calcolo? Non digitatelo due volte.",
       "desc": "Avete un protocollo dei bolli di uno scanner grandine o un calcolo SilverDAT in PDF? PDR Kalk legge i numeri direttamente dal documento: elementi e numero di bolli per classe di grandezza — nei calcoli SilverDAT anche dati del veicolo, parti con prezzi, posizioni di smontaggio/rimontaggio e costi accessori. Verificate l'acquisizione in una schermata di controllo (Verrà acquisito · Da chiarire · Invariato) e proseguite come sempre: rapporto, approvazione del cliente, assicurazione, fattura.",
@@ -241,8 +241,8 @@
         "Legge PDF con livello di testo — niente scansioni o foto",
         "Elaborazione interamente sul vostro dispositivo",
         "Nessuna interfaccia con SilverDAT — viene letto un PDF esistente",
-        "Prima la Svizzera (regione CH, tariffa svizzera)",
-        "Da attivare in Impostazioni → Grandine"
+        "In tutte le regioni — per gli incarichi sulle tabelle tariffarie VFFS 2025 e Zurigo 2024",
+        "Attivo per impostazione predefinita (per disattivarlo: Impostazioni → Danni da grandine → Importazione documenti)"
       ],
       "flow": [
         "Calcolo esistente",
@@ -253,27 +253,39 @@
     },
     "items": [
       {
-        "title": "Lingua dei documenti",
-        "desc": "Usare l'app nella vostra lingua e inviare comunque fatture, rapporti ed e-mail nella lingua del cliente. Si cambia con l'icona del globo.",
+        "title": "Dettaglio degli AW per elemento",
+        "desc": "Un clic sul valore AW di un elemento mostra ogni passo di calcolo — valore della tabella, regola delle grandezze miste, supplementi e arrotondamento — copiabile come testo. Le «Regole della tabella tariffaria» mostrano ora anche i valori della tabella (VFFS 2025, Zurigo 2024).",
         "status": "new",
-        "version": "4.26.63"
+        "version": "4.27.28"
       },
       {
-        "title": "Forfait / manuale in ogni Paese",
-        "desc": "La modalità forfettaria funziona ora indipendentemente dalla tabella tariffaria. Parti danneggiate, prestazioni esterne e costi accessori sono disponibili anche nella lista AW tedesca e nella tabella belga.",
+        "title": "Inserire gli AW dell'assicurazione",
+        "desc": "Tabelle svizzere: «Regolare gli AW» funziona ora anche su un elemento senza bolli registrati — toccare la matita e inserire gli AW del calcolo dell'assicurazione. Come finora, il valore è contrassegnato con *.",
         "status": "new",
-        "version": "4.26.63"
+        "version": "4.27.28"
       },
       {
-        "title": "Trasferire o condividere un incarico",
-        "desc": "Inviare un incarico come file a un'officina partner — lì appare come incarico proprio, con il suo numero e la sua carta intestata. In più la ricerca ovunque con Ctrl+K.",
+        "title": "Fatture all'assicurazione: righe «di cui …» a scelta",
+        "desc": "Impostazioni → Documenti: «Mostrare parti, prestazioni esterne e spese accessorie sulle fatture di assicurazione diretta» (predefinito: attivo). Se disattivato, nessuna delle due fatture mostra più le righe «di cui …», anche in ristampa.",
         "status": "new",
-        "version": "4.26.59"
+        "version": "4.27.28"
       }
     ],
     "also": {
       "title": "Anche nuovo",
       "items": [
+        {
+          "title": "Lingua dei documenti",
+          "desc": "usare l'app nella vostra lingua e inviare fatture, rapporti ed e-mail nella lingua del cliente"
+        },
+        {
+          "title": "Forfait / manuale in ogni Paese",
+          "desc": "indipendentemente dalla tabella tariffaria, con parti danneggiate, prestazioni esterne e costi accessori"
+        },
+        {
+          "title": "Trasferire o condividere un incarico",
+          "desc": "come file a un'officina partner — lì appare come incarico proprio, con il suo numero e la sua carta intestata"
+        },
         {
           "title": "Smontaggio/rimontaggio come lista di posizioni",
           "desc": "singole posizioni per rapporto, con AW, importo o forfait"
@@ -870,12 +882,12 @@
         {
           "title": "Calcolo SilverDAT (PDF)",
           "badge": "new",
-          "badgeLabel": "Nuovo · prima la Svizzera"
+          "badgeLabel": "Nuovo · VFFS & Zurigo"
         },
         {
           "title": "Protocollo bolli dello scanner grandine (PDF)",
           "badge": "new",
-          "badgeLabel": "Nuovo · prima la Svizzera"
+          "badgeLabel": "Nuovo · VFFS & Zurigo"
         },
         {
           "title": "Licenza di circolazione e VIN",
@@ -1404,7 +1416,7 @@
       {
         "id": "import",
         "q": "Posso importare calcoli SilverDAT o protocolli dello scanner grandine?",
-        "a": "Sì, per ora in Svizzera (regione CH con tariffa svizzera; da attivare in Impostazioni → Grandine). PDR Kalk legge PDF esistenti dotati di livello di testo — non scansioni o foto — mostra una schermata di controllo e, dopo la vostra approvazione, acquisisce elementi, bolli, parti, smontaggio/rimontaggio e costi accessori. Tutto in locale. Non è un'interfaccia con SilverDAT, ma la lettura di un PDF che già possedete."
+        "a": "Sì — per gli incarichi sulle tabelle tariffarie svizzere VFFS 2025 e Zurigo 2024, in tutte le regioni; la funzione è attiva per impostazione predefinita. PDR Kalk legge PDF esistenti dotati di livello di testo — non scansioni o foto — mostra una schermata di controllo e, dopo la vostra approvazione, acquisisce elementi, bolli, parti, smontaggio/rimontaggio e costi accessori. Se un incarico è fatturato in EUR, vengono acquisiti i bolli e il veicolo, non gli importi in CHF del documento. Tutto in locale. Non è un'interfaccia con SilverDAT, ma la lettura di un PDF che già possedete."
       },
       {
         "id": "countries",
@@ -2472,7 +2484,7 @@
     "company": "Balmer Storm Solutions",
     "tagline": "Prodotto in Svizzera.",
     "techNote": "Sviluppato da un tecnico PDR con oltre 25 anni di esperienza.",
-    "copyright": "© 2026 Balmer Storm Solutions. Tutti i diritti riservati.",
+    "copyright": "© 2027 Balmer Storm Solutions. Tutti i diritti riservati.",
     "regions": "Disponibile in",
     "intl": "Seguiranno altri Paesi.",
     "versionLabel": "Versione {version}",
@@ -2568,7 +2580,7 @@
     },
     "import": {
       "metaTitle": "Importare PDF SilverDAT e dello scanner grandine | PDR Kalk",
-      "metaDescription": "Acquisire in PDR Kalk calcoli SilverDAT e protocolli dei bolli esistenti in PDF invece di digitarli — elaborazione locale, con schermata di controllo. Per ora in Svizzera.",
+      "metaDescription": "Acquisire in PDR Kalk calcoli SilverDAT e protocolli dei bolli esistenti in PDF invece di digitarli — elaborazione locale, con schermata di controllo. Per VFFS 2025 e Zurigo 2024.",
       "eyebrow": "Import documenti",
       "title": "State ancora digitando a mano i dati dello scanner grandine?",
       "lead": "PDR Kalk legge protocolli dei bolli e calcoli SilverDAT in PDF — in locale sul vostro dispositivo, con una schermata di controllo prima dell'acquisizione. Poi proseguite come sempre: rapporto, approvazione del cliente, assicurazione, fattura.",
@@ -2602,8 +2614,8 @@
       ],
       "steps": [
         {
-          "t": "Attivare, scegliere il PDF",
-          "d": "Attivate una volta in Impostazioni → Grandine, poi scegliete il PDF. Serve un livello di testo — scansioni e foto non funzionano; PDR Kalk riconosce da solo il tipo di documento.",
+          "t": "«Importa documento», scegliere il PDF",
+          "d": "Fate clic su «Importa documento» nell'editor grandine e scegliete il PDF; la funzione è attiva per impostazione predefinita. Serve un livello di testo — scansioni e foto non funzionano; PDR Kalk riconosce da solo il tipo di documento.",
           "file": "hagel-auftrag.jpg"
         },
         {

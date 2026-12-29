@@ -12,7 +12,7 @@
     "ai": "Optional · AI",
     "windows": "Windows only",
     "released": "Released",
-    "region": "Switzerland first"
+    "region": "Swiss tariff tables"
   },
   "nav": {
     "features": "Features",
@@ -233,7 +233,7 @@
     "featured": {
       "badges": [
         "New in {version}",
-        "Switzerland first"
+        "Swiss tariff tables"
       ],
       "title": "Already have a calculation? Don't enter it twice.",
       "desc": "Got a hail-scanner dent protocol or a SilverDAT calculation as a PDF? PDR Kalk reads the figures straight from the document: panels and dent counts per size band — for SilverDAT calculations also vehicle data, parts with prices, removal/refitting items and additional costs. You check the result in a review screen (Will be applied · To clarify · Unchanged) and carry on as usual: report, customer approval, insurer, invoice.",
@@ -241,8 +241,8 @@
         "Reads PDFs with a text layer — no scans or photos",
         "Processed entirely on your device",
         "Not an interface to SilverDAT — it reads an existing PDF",
-        "Switzerland first (CH region, Swiss tariff)",
-        "Switch it on under Settings → Hail"
+        "In every region — for jobs on the tariff tables VFFS 2025 and Zurich 2024",
+        "Switched on by default (to switch it off: Settings → Hail damage → Document import)"
       ],
       "flow": [
         "Existing calculation",
@@ -253,27 +253,39 @@
     },
     "items": [
       {
-        "title": "Document language",
-        "desc": "Use the app in your own language and still send invoices, reports and emails in your customer's language. Switch with the globe icon.",
+        "title": "AW breakdown per panel",
+        "desc": "A click on the AW value of a panel shows every calculation step — table value, mixed-size rule, surcharges and rounding — ready to copy as text. The “Pricing table rules” now also show the values of the table (VFFS 2025, Zurich 2024).",
         "status": "new",
-        "version": "4.26.63"
+        "version": "4.27.28"
       },
       {
-        "title": "Fixed price / manual in every country",
-        "desc": "Fixed-price mode now works independently of the tariff table. Damaged parts, outsourced work and additional costs are also available in the German AW list and the Belgian table.",
+        "title": "Enter the insurer’s AW",
+        "desc": "Swiss tables: “Adjust AW” now also works on a panel without recorded dents — tap the pencil and enter the AW from the insurer’s calculation. As before, the value is marked with *.",
         "status": "new",
-        "version": "4.26.63"
+        "version": "4.27.28"
       },
       {
-        "title": "Hand over or share a job",
-        "desc": "Send a job as a file to a partner workshop — it appears there as their own job, with their number and letterhead. Plus search everywhere with Ctrl+K.",
+        "title": "Insurer invoices: “of which …” lines optional",
+        "desc": "Settings → Documents: “Show parts, third-party services and ancillary costs on direct insurance invoices” (default: on). Switched off, neither invoice shows the “of which …” lines any more — also when printed again.",
         "status": "new",
-        "version": "4.26.59"
+        "version": "4.27.28"
       }
     ],
     "also": {
       "title": "Also new",
       "items": [
+        {
+          "title": "Document language",
+          "desc": "use the app in your own language and send invoices, reports and emails in your customer’s language"
+        },
+        {
+          "title": "Fixed price / manual in every country",
+          "desc": "independent of the tariff table, with damaged parts, outsourced work and additional costs"
+        },
+        {
+          "title": "Hand over or share a job",
+          "desc": "as a file to a partner workshop — it appears there as their own job, with their number and letterhead"
+        },
         {
           "title": "Removal/refitting as a priced list",
           "desc": "individual items per report, with AW, an amount or as a fixed price"
@@ -870,12 +882,12 @@
         {
           "title": "SilverDAT calculation (PDF)",
           "badge": "new",
-          "badgeLabel": "New · Switzerland first"
+          "badgeLabel": "New · VFFS & Zurich"
         },
         {
           "title": "Hail-scanner dent protocol (PDF)",
           "badge": "new",
-          "badgeLabel": "New · Switzerland first"
+          "badgeLabel": "New · VFFS & Zurich"
         },
         {
           "title": "Vehicle registration & VIN",
@@ -1404,7 +1416,7 @@
       {
         "id": "import",
         "q": "Can I import SilverDAT calculations or hail-scanner protocols?",
-        "a": "Yes, for Switzerland first (CH region with the Swiss tariff; switch it on under Settings → Hail). PDR Kalk reads existing PDFs that have a text layer — not scans or photos — shows a review screen and, once you approve, applies panels, dents, parts, removal/refitting and additional costs. All locally. It is not an interface to SilverDAT; it reads a PDF you already have."
+        "a": "Yes — for jobs on the Swiss tariff tables VFFS 2025 and Zurich 2024, in every region; the function is switched on by default. PDR Kalk reads existing PDFs that have a text layer — not scans or photos — shows a review screen and, once you approve, applies panels, dents, parts, removal/refitting and additional costs. If a job is billed in EUR, dents and vehicle are imported, the CHF amounts of the document are not. All locally. It is not an interface to SilverDAT; it reads a PDF you already have."
       },
       {
         "id": "countries",
@@ -2472,7 +2484,7 @@
     "company": "Balmer Storm Solutions",
     "tagline": "Made in Switzerland.",
     "techNote": "Built by a PDR technician with over 25 years of experience.",
-    "copyright": "© 2026 Balmer Storm Solutions. All rights reserved.",
+    "copyright": "© 2027 Balmer Storm Solutions. All rights reserved.",
     "regions": "Available in",
     "intl": "More countries to follow.",
     "versionLabel": "Version {version}",
@@ -2568,7 +2580,7 @@
     },
     "import": {
       "metaTitle": "Import SilverDAT & hail-scanner PDFs | PDR Kalk",
-      "metaDescription": "Bring existing SilverDAT calculations and hail-scanner dent protocols into PDR Kalk as a PDF instead of typing them — processed locally, with a review screen. Switzerland first.",
+      "metaDescription": "Bring existing SilverDAT calculations and hail-scanner dent protocols into PDR Kalk as a PDF instead of typing them — processed locally, with a review screen. For VFFS 2025 and Zurich 2024.",
       "eyebrow": "Document import",
       "title": "Still typing hail-scanner figures by hand?",
       "lead": "PDR Kalk reads dent protocols and SilverDAT calculations from a PDF — locally on your device, with a review screen before anything is applied. After that you carry on as usual: report, customer approval, insurer, invoice.",
@@ -2602,8 +2614,8 @@
       ],
       "steps": [
         {
-          "t": "Switch it on, pick the PDF",
-          "d": "Enable it once under Settings → Hail, then pick the PDF. It needs a text layer — scans and photos will not work; PDR Kalk recognises the document type itself.",
+          "t": "“Import document”, pick the PDF",
+          "d": "Click “Import document” in the hail editor and pick the PDF; the function is switched on by default. It needs a text layer — scans and photos will not work; PDR Kalk recognises the document type itself.",
           "file": "hagel-auftrag.jpg"
         },
         {

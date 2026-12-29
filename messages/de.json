@@ -12,7 +12,7 @@
     "ai": "Optional · KI",
     "windows": "Nur Windows",
     "released": "Veröffentlicht",
-    "region": "Vorerst Schweiz"
+    "region": "Schweizer Tariftabellen"
   },
   "nav": {
     "features": "Funktionen",
@@ -233,7 +233,7 @@
     "featured": {
       "badges": [
         "Neu in {version}",
-        "Vorerst Schweiz"
+        "Schweizer Tariftabellen"
       ],
       "title": "Schon eine Kalkulation? Nicht zweimal eintippen.",
       "desc": "Dellenprotokoll vom Hagelscanner oder SilverDAT-Kalkulation als PDF vorhanden? PDR Kalk liest die Zahlen direkt aus dem Dokument: Bauteile und Dellen pro Grössenklasse — bei SilverDAT-Kalkulationen zusätzlich Fahrzeugdaten, Teile mit Preisen, De-/Montage-Positionen und Nebenkosten. Sie prüfen die Übernahme in einer Kontrollansicht «Wird übernommen · Zu klären · Unverändert» und arbeiten weiter wie gewohnt: Rapport, Kundenfreigabe, Versicherung, Rechnung.",
@@ -241,8 +241,8 @@
         "Liest PDFs mit Textebene — keine Scans oder Fotos",
         "Auswertung vollständig auf Ihrem Gerät",
         "Keine Schnittstelle zu SilverDAT — es wird ein vorhandenes PDF gelesen",
-        "Vorerst Schweiz (Region CH, Schweizer Tarif)",
-        "Einschalten unter Einstellungen → Hagelschaden"
+        "In jeder Region — für Aufträge auf den Tariftabellen VFFS 2025 und Zürich 2024",
+        "Standardmässig eingeschaltet (ausschalten: Einstellungen → Hagelschaden → Dokumentimport)"
       ],
       "flow": [
         "Vorhandene Kalkulation",
@@ -253,27 +253,39 @@
     },
     "items": [
       {
-        "title": "Dokumentsprache",
-        "desc": "Die App in Ihrer Sprache bedienen und Rechnungen, Rapporte und E-Mails trotzdem in der Sprache des Kunden verschicken. Umschalten über das Globus-Symbol.",
+        "title": "AW-Nachweis pro Bauteil",
+        "desc": "Ein Klick auf den AW-Wert eines Bauteils zeigt jeden Rechenschritt — Tabellenwert, Mischregel, Zuschläge und Rundung — und lässt sich als Text kopieren. Die «Regeln der Tariftabelle» zeigen neu auch die Werte der Tabelle (VFFS 2025, Zürich 2024).",
         "status": "new",
-        "version": "4.26.63"
+        "version": "4.27.28"
       },
       {
-        "title": "Pauschal / Manuell in jedem Land",
-        "desc": "Der Pauschal-Modus arbeitet unabhängig von der Tariftabelle. Beschädigte Teile, Fremdleistungen und Nebenkosten stehen jetzt auch in der Deutschen AW-Liste und in der belgischen Tabelle zur Verfügung.",
+        "title": "AW der Versicherung eintragen",
+        "desc": "Schweizer Tabellen: «AW anpassen» geht jetzt auch bei einem Bauteil ohne erfasste Dellen — Stift antippen und den AW aus der Kalkulation der Versicherung eintragen. Der Wert ist wie bisher mit * markiert.",
         "status": "new",
-        "version": "4.26.63"
+        "version": "4.27.28"
       },
       {
-        "title": "Auftrag übergeben oder teilen",
-        "desc": "Einen Auftrag als Datei an einen Partnerbetrieb geben — dort erscheint er als eigener Auftrag mit dessen Nummer und Briefkopf. Ausserdem neu: «Suche überall» mit Strg+K.",
+        "title": "Versicherungsrechnung: «davon …»-Zeilen abschaltbar",
+        "desc": "Einstellungen → Dokumente: «Teile, Fremdleistungen und Nebenkosten auf Direkt-Versicherungsrechnungen ausweisen» (Standard: ein). Ausgeschaltet zeigen beide Rechnungen keine «davon …»-Zeilen mehr — auch beim erneuten Drucken.",
         "status": "new",
-        "version": "4.26.59"
+        "version": "4.27.28"
       }
     ],
     "also": {
       "title": "Ebenfalls neu",
       "items": [
+        {
+          "title": "Dokumentsprache",
+          "desc": "die App in Ihrer Sprache bedienen, Rechnungen, Rapporte und E-Mails in der Sprache des Kunden verschicken"
+        },
+        {
+          "title": "Pauschal / Manuell in jedem Land",
+          "desc": "unabhängig von der Tariftabelle, mit beschädigten Teilen, Fremdleistungen und Nebenkosten"
+        },
+        {
+          "title": "Auftrag übergeben oder teilen",
+          "desc": "als Datei an einen Partnerbetrieb — dort ein eigener Auftrag mit dessen Nummer und Briefkopf"
+        },
         {
           "title": "De-/Montage-Positionsliste",
           "desc": "einzelne Positionen pro Rapport, wahlweise mit AW, Betrag oder als Pauschale"
@@ -870,12 +882,12 @@
         {
           "title": "SilverDAT-Kalkulation (PDF)",
           "badge": "new",
-          "badgeLabel": "Neu · vorerst CH"
+          "badgeLabel": "Neu · VFFS & Zürich"
         },
         {
           "title": "Hagelscanner-Dellenprotokoll (PDF)",
           "badge": "new",
-          "badgeLabel": "Neu · vorerst CH"
+          "badgeLabel": "Neu · VFFS & Zürich"
         },
         {
           "title": "Fahrzeugausweis & VIN",
@@ -1404,7 +1416,7 @@
       {
         "id": "import",
         "q": "Kann ich SilverDAT-Kalkulationen oder Hagelscanner-Protokolle importieren?",
-        "a": "Ja, vorerst für die Schweiz (Region CH mit Schweizer Tarif; einschalten unter Einstellungen → Hagelschaden). PDR Kalk liest vorhandene PDFs mit Textebene — keine Scans oder Fotos — zeigt eine Kontrollansicht und übernimmt auf Ihre Freigabe Bauteile, Dellen, Teile, De-/Montage und Nebenkosten. Alles lokal. Es ist keine Schnittstelle zu SilverDAT, sondern das Lesen eines vorhandenen PDF."
+        "a": "Ja — für Aufträge auf den Schweizer Tariftabellen VFFS 2025 und Zürich 2024, in jeder Region; die Funktion ist standardmässig eingeschaltet. PDR Kalk liest vorhandene PDFs mit Textebene — keine Scans oder Fotos — zeigt eine Kontrollansicht und übernimmt auf Ihre Freigabe Bauteile, Dellen, Teile, De-/Montage und Nebenkosten. Rechnet ein Auftrag in EUR, werden Dellen und Fahrzeug übernommen, die CHF-Beträge des Dokuments nicht. Alles lokal. Es ist keine Schnittstelle zu SilverDAT, sondern das Lesen eines vorhandenen PDF."
       },
       {
         "id": "countries",
@@ -2472,7 +2484,7 @@
     "company": "Balmer Storm Solutions",
     "tagline": "Entwickelt in der Schweiz.",
     "techNote": "Entwickelt von einem PDR-Techniker mit über 25 Jahren Erfahrung.",
-    "copyright": "© 2026 Balmer Storm Solutions. Alle Rechte vorbehalten.",
+    "copyright": "© 2027 Balmer Storm Solutions. Alle Rechte vorbehalten.",
     "regions": "Verfügbar in diesen Ländern",
     "intl": "Weitere Länder folgen.",
     "versionLabel": "Version {version}",
@@ -2568,7 +2580,7 @@
     },
     "import": {
       "metaTitle": "SilverDAT- & Hagelscanner-PDF importieren | PDR Kalk",
-      "metaDescription": "Vorhandene SilverDAT-Kalkulationen und Hagelscanner-Dellenprotokolle als PDF in PDR Kalk übernehmen statt abtippen — lokal ausgewertet, mit Kontrollansicht. Vorerst Schweiz.",
+      "metaDescription": "Vorhandene SilverDAT-Kalkulationen und Hagelscanner-Dellenprotokolle als PDF in PDR Kalk übernehmen statt abtippen — lokal ausgewertet, mit Kontrollansicht. Für VFFS 2025 und Zürich 2024.",
       "eyebrow": "Dokumentimport",
       "title": "Hagelscanner-Daten noch von Hand abtippen?",
       "lead": "PDR Kalk liest Dellenprotokolle und SilverDAT-Kalkulationen als PDF ein — lokal auf Ihrem Gerät, mit Kontrollansicht vor der Übernahme. Danach arbeiten Sie weiter wie gewohnt: Rapport, Kundenfreigabe, Versicherung, Rechnung.",
@@ -2602,8 +2614,8 @@
       ],
       "steps": [
         {
-          "t": "Funktion einschalten, PDF wählen",
-          "d": "Einmalig unter Einstellungen → Hagelschaden aktivieren, dann das PDF wählen. Es braucht eine Textebene — Scans und Fotos funktionieren nicht; den Dokumenttyp erkennt PDR Kalk selbst.",
+          "t": "«Dokument importieren», PDF wählen",
+          "d": "Im Hagel-Editor auf «Dokument importieren» klicken und das PDF wählen; die Funktion ist standardmässig eingeschaltet. Es braucht eine Textebene — Scans und Fotos funktionieren nicht; den Dokumenttyp erkennt PDR Kalk selbst.",
           "file": "hagel-auftrag.jpg"
         },
         {

@@ -12,7 +12,7 @@
     "ai": "Optionnel · IA",
     "windows": "Windows uniquement",
     "released": "Publié",
-    "region": "Suisse pour l'instant"
+    "region": "Tables tarifaires suisses"
   },
   "nav": {
     "features": "Fonctions",
@@ -233,7 +233,7 @@
     "featured": {
       "badges": [
         "Nouveau dans {version}",
-        "Suisse pour l'instant"
+        "Tables tarifaires suisses"
       ],
       "title": "Déjà un calcul ? Ne le saisissez pas deux fois.",
       "desc": "Vous avez un protocole d'impacts d'un scanner grêle ou un calcul SilverDAT en PDF ? PDR Kalk lit les chiffres directement dans le document : éléments et nombre d'impacts par classe de taille — pour les calculs SilverDAT également les données du véhicule, les pièces avec leurs prix, les positions de dépose/repose et les frais annexes. Vous vérifiez la reprise dans un écran de contrôle « Sera repris · À clarifier · Inchangé » et vous continuez comme d'habitude : rapport, accord du client, assurance, facture.",
@@ -241,8 +241,8 @@
         "Lit les PDF avec couche de texte — ni scans ni photos",
         "Traitement entièrement sur votre appareil",
         "Aucune interface avec SilverDAT — un PDF existant est lu",
-        "Pour l'instant la Suisse (région CH, tarif suisse)",
-        "À activer sous Paramètres → Grêle"
+        "Dans toutes les régions — pour les mandats sur les tables tarifaires VFFS 2025 et Zurich 2024",
+        "Activé par défaut (pour le désactiver : Paramètres → Dégâts de grêle → Import de documents)"
       ],
       "flow": [
         "Calcul existant",
@@ -253,27 +253,39 @@
     },
     "items": [
       {
-        "title": "Langue des documents",
-        "desc": "Utiliser l'application dans votre langue et envoyer malgré tout factures, rapports et e-mails dans la langue du client. Bascule via l'icône du globe.",
+        "title": "Détail des AW par élément",
+        "desc": "Un clic sur la valeur AW d'un élément affiche chaque étape de calcul — valeur de la table, règle des tailles mixtes, suppléments et arrondi — copiable comme texte. Les « Règles de la table tarifaire » montrent désormais aussi les valeurs de la table (VFFS 2025, Zurich 2024).",
         "status": "new",
-        "version": "4.26.63"
+        "version": "4.27.28"
       },
       {
-        "title": "Forfait / manuel dans chaque pays",
-        "desc": "Le mode forfait fonctionne désormais indépendamment de la table tarifaire. Pièces endommagées, prestations externes et frais annexes sont aussi disponibles dans la liste AW allemande et la table belge.",
+        "title": "Saisir les AW de l'assurance",
+        "desc": "Tables suisses : « Ajuster AW » fonctionne désormais aussi sur un élément sans impacts saisis — toucher le crayon et saisir les AW du calcul de l'assurance. Comme avant, la valeur est marquée d'un *.",
         "status": "new",
-        "version": "4.26.63"
+        "version": "4.27.28"
       },
       {
-        "title": "Transmettre ou partager un mandat",
-        "desc": "Envoyer un mandat sous forme de fichier à un atelier partenaire — il y apparaît comme son propre mandat, avec son numéro et son en-tête. Plus la recherche partout avec Ctrl+K.",
+        "title": "Factures d'assurance : lignes « dont … » au choix",
+        "desc": "Paramètres → Documents : « Afficher pièces, prestations externes et frais annexes sur les factures d'assurance directe » (par défaut : activé). Désactivé, aucune des deux factures n'affiche plus les lignes « dont … », même à la réimpression.",
         "status": "new",
-        "version": "4.26.59"
+        "version": "4.27.28"
       }
     ],
     "also": {
       "title": "Également nouveau",
       "items": [
+        {
+          "title": "Langue des documents",
+          "desc": "utiliser l'application dans votre langue et envoyer factures, rapports et e-mails dans la langue du client"
+        },
+        {
+          "title": "Forfait / manuel dans chaque pays",
+          "desc": "indépendamment de la table tarifaire, avec pièces endommagées, prestations externes et frais annexes"
+        },
+        {
+          "title": "Transmettre ou partager un mandat",
+          "desc": "sous forme de fichier à un atelier partenaire — il y apparaît comme son propre mandat, avec son numéro et son en-tête"
+        },
         {
           "title": "Dépose/repose en liste de positions",
           "desc": "positions individuelles par rapport, au choix en AW, en montant ou au forfait"
@@ -870,12 +882,12 @@
         {
           "title": "Calcul SilverDAT (PDF)",
           "badge": "new",
-          "badgeLabel": "Nouveau · Suisse pour l'instant"
+          "badgeLabel": "Nouveau · VFFS & Zurich"
         },
         {
           "title": "Protocole d'impacts du scanner grêle (PDF)",
           "badge": "new",
-          "badgeLabel": "Nouveau · Suisse pour l'instant"
+          "badgeLabel": "Nouveau · VFFS & Zurich"
         },
         {
           "title": "Permis de circulation et VIN",
@@ -1404,7 +1416,7 @@
       {
         "id": "import",
         "q": "Puis-je importer des calculs SilverDAT ou des protocoles de scanner grêle ?",
-        "a": "Oui, d'abord pour la Suisse (région CH avec tarif suisse ; à activer sous Paramètres → Grêle). PDR Kalk lit les PDF existants dotés d'une couche de texte — ni scans ni photos — affiche un écran de contrôle et, après votre validation, reprend les éléments, les impacts, les pièces, la dépose/repose et les frais annexes. Le tout en local. Il ne s'agit pas d'une interface avec SilverDAT, mais de la lecture d'un PDF que vous possédez déjà."
+        "a": "Oui — pour les mandats sur les tables tarifaires suisses VFFS 2025 et Zurich 2024, dans toutes les régions ; la fonction est activée par défaut. PDR Kalk lit les PDF existants dotés d'une couche de texte — ni scans ni photos — affiche un écran de contrôle et, après votre validation, reprend les éléments, les impacts, les pièces, la dépose/repose et les frais annexes. Si un mandat est facturé en EUR, les impacts et le véhicule sont repris, les montants en CHF du document ne le sont pas. Le tout en local. Il ne s'agit pas d'une interface avec SilverDAT, mais de la lecture d'un PDF que vous possédez déjà."
       },
       {
         "id": "countries",
@@ -2472,7 +2484,7 @@
     "company": "Balmer Storm Solutions",
     "tagline": "Développé en Suisse.",
     "techNote": "Développé par un technicien DSP avec plus de 25 ans d'expérience.",
-    "copyright": "© 2026 Balmer Storm Solutions. Tous droits réservés.",
+    "copyright": "© 2027 Balmer Storm Solutions. Tous droits réservés.",
     "regions": "Disponible dans ces pays",
     "intl": "D'autres pays suivront.",
     "versionLabel": "Version {version}",
@@ -2568,7 +2580,7 @@
     },
     "import": {
       "metaTitle": "Importer des PDF SilverDAT et scanner grêle | PDR Kalk",
-      "metaDescription": "Reprendre dans PDR Kalk les calculs SilverDAT et les protocoles d'impacts existants en PDF au lieu de les saisir — traitement local, avec écran de contrôle. Pour l'instant en Suisse.",
+      "metaDescription": "Reprendre dans PDR Kalk les calculs SilverDAT et les protocoles d'impacts existants en PDF au lieu de les saisir — traitement local, avec écran de contrôle. Pour VFFS 2025 et Zurich 2024.",
       "eyebrow": "Import de documents",
       "title": "Toujours en train de saisir les données du scanner grêle à la main ?",
       "lead": "PDR Kalk lit les protocoles d'impacts et les calculs SilverDAT en PDF — en local sur votre appareil, avec un écran de contrôle avant la reprise. Ensuite, vous continuez comme d'habitude : rapport, accord du client, assurance, facture.",
@@ -2602,8 +2614,8 @@
       ],
       "steps": [
         {
-          "t": "Activer, choisir le PDF",
-          "d": "Activez une fois sous Paramètres → Grêle, puis choisissez le PDF. Il doit comporter une couche de texte — ni scans ni photos ; PDR Kalk reconnaît lui-même le type de document.",
+          "t": "« Importer un document », choisir le PDF",
+          "d": "Cliquez sur « Importer un document » dans l'éditeur grêle et choisissez le PDF ; la fonction est activée par défaut. Il doit comporter une couche de texte — ni scans ni photos ; PDR Kalk reconnaît lui-même le type de document.",
           "file": "hagel-auftrag.jpg"
         },
         {
