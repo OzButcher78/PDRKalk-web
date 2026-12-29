@@ -630,6 +630,35 @@ button.shot-frame { padding: 0; cursor: zoom-in; }
   .wf-steps.playing li:nth-child(7) .wf-num { animation-delay: 0.78s; }
 }
 
+/* Licence journey (pricing, contact aside): the bubbles light up one after
+   the other, the line between them carries the light on. */
+@media (prefers-reduced-motion: no-preference) {
+  .journey.playing > li::before { animation: journeyGlow 0.95s ease-out var(--start); }
+  .journey.playing > li::after { animation: journeyLine 0.7s ease-in-out calc(var(--start) + 0.3s); }
+  .journey.playing > li:nth-child(2)::before { animation-delay: calc(var(--start) + 0.5s); }
+  .journey.playing > li:nth-child(2)::after { animation-delay: calc(var(--start) + 0.8s); }
+  .journey.playing > li:nth-child(3)::before { animation-delay: calc(var(--start) + 1s); }
+  .journey.playing > li:nth-child(3)::after { animation-delay: calc(var(--start) + 1.3s); }
+  .journey.playing > li:nth-child(4)::before { animation-delay: calc(var(--start) + 1.5s); }
+}
+@keyframes journeyGlow {
+  30% {
+    background: var(--red);
+    color: #fff;
+    transform: scale(1.12);
+    box-shadow: 0 0 0 5px rgba(232,0,29,0.18), 0 0 20px 4px rgba(232,0,29,0.55);
+  }
+  60% {
+    background: var(--red);
+    color: #fff;
+    transform: scale(1.04);
+    box-shadow: 0 0 0 9px rgba(232,0,29,0), 0 0 14px 2px rgba(232,0,29,0.3);
+  }
+}
+@keyframes journeyLine {
+  45% { background: var(--red); box-shadow: 0 0 8px rgba(232,0,29,0.6); }
+}
+
 @keyframes icDraw {
   from { stroke-dasharray: 1 2; stroke-dashoffset: 1.3; }
   to   { stroke-dasharray: 1 2; stroke-dashoffset: 0; }

@@ -499,7 +499,7 @@ function ContactJourney() {
   return (
     <>
       <h3 className="t-h3" style={{fontSize: '1.05rem', marginBottom: '1rem'}}>{journey.title}</h3>
-      <ol className="journey">
+      <ol className="journey" data-animate="flow">
         {journey.steps.map((step, i) => (
           <li key={i} data-n={i + 1}>
             <p className="journey-t">{p(`journey.steps.${i}.t`, {days: TRIAL_DAYS})}</p>

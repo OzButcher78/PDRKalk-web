@@ -89,7 +89,7 @@ export default function Pricing({home = '/'}: {home?: string} = {}) {
 
           <div>
             <h3 className="t-h3" style={{marginBottom: '1.25rem'}}>{journey.title}</h3>
-            <ol className="journey">
+            <ol className="journey" data-animate="flow">
               {journey.steps.map((step, i) => (
                 <li key={i} data-n={i + 1}>
                   <p className="journey-t">{t(`journey.steps.${i}.t`, {days: TRIAL_DAYS})}</p>

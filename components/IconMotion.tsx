@@ -8,8 +8,9 @@ import {useEffect} from 'react';
  * Every `[data-animate]` element is complete at rest — also without scripts
  * and under prefers-reduced-motion. It plays once when it scrolls into view
  * (`.playing` + `.arrival`, staggered through `--order` for elements that
- * arrive together) and, for `data-animate="icon"`, again when its card is
- * hovered or reached with the keyboard. The motion itself is CSS
+ * arrive together) and, unless it is `data-animate="once"`, again when its
+ * card is hovered or reached with the keyboard ("icon": an icon tile,
+ * "flow": the licence steps). The motion itself is CSS
  * (app/globals.css, "Icon motion"); this only adds and removes the classes.
  *
  * Mounted once per home page; renders nothing.
@@ -43,17 +44,19 @@ export default function IconMotion() {
       // the next card may appear long after the previous one has finished.
       let order = 0;
       for (const entry of entries) {
-        if (!entry.isIntersecting || entry.intersectionRatio < 0.8) continue;
         const el = entry.target as HTMLElement;
+        // A list of steps is taller than an icon: half of it in view is enough.
+        const need = el.dataset.animate === 'flow' ? 0.5 : 0.8;
+        if (!entry.isIntersecting || entry.intersectionRatio < need) continue;
         observer.unobserve(el);
         el.style.setProperty('--order', String(Math.min(order++, 5)));
         void play(el, true);
       }
-    }, {threshold: 0.8});
+    }, {threshold: [0.5, 0.8]});
 
     for (const el of targets) {
       observer.observe(el);
-      if (el.dataset.animate !== 'icon' || !el.parentElement) continue;
+      if (el.dataset.animate === 'once' || !el.parentElement) continue;
       const card = el.parentElement;
       const {signal} = listeners;
       // Touch also fires pointerenter. Taps and links are left alone.
