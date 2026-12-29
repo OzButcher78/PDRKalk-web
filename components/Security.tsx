@@ -32,7 +32,7 @@ export default function Security({showPrivacy = true, locale}: {showPrivacy?: bo
         <div className="sec-grid">
           {items.map((item, i) => (
             <article key={i} className="card-dark" style={{['--accent' as string]: 'var(--blue)'} as CSSProperties}>
-              <div className="icon-tile-dark" aria-hidden>{groupIcons[item.icon] ?? groupIcons.shield}</div>
+              <div className="icon-tile-dark" data-animate="icon" aria-hidden>{groupIcons[item.icon] ?? groupIcons.shield}</div>
               <h3 className="t-h3" style={{marginTop: '0.9rem'}}>{item.title}</h3>
               <p className="small" style={{margin: '0.6rem 0 0', color: 'var(--text-dark-mute)'}}>{item.desc}</p>
 

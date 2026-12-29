@@ -579,6 +579,138 @@ button.shot-frame { padding: 0; cursor: zoom-in; }
   .trust-dot { animation: dotGlow 2.5s ease-in-out infinite; }
 }
 
+/* --------------------------------------------------------------------------
+   Icon motion — components/IconMotion.tsx adds .playing to a [data-animate]
+   element when it scrolls into view (with .arrival and a staggered --order)
+   and again when its card is hovered or focused. Every icon is complete at
+   rest; the ic-* parts are named in lib/icons.tsx.
+   -------------------------------------------------------------------------- */
+@media (prefers-reduced-motion: no-preference) {
+  [data-animate].playing { --start: 0s; }
+  [data-animate].playing.arrival { --start: calc(0.12s + var(--order, 0) * 0.12s); }
+
+  .playing svg :is(g, path, rect, circle) { transform-box: fill-box; transform-origin: center; }
+
+  /* drawn strokes: shield tick, offline slash, invoice lines */
+  .playing .ic-tick,
+  .playing .ic-slash { animation: icDraw 0.6s ease-out var(--start) backwards; }
+  .playing .ic-line { animation: icDraw 0.32s ease-out var(--start) backwards; }
+  .playing .ic-line--2 { animation-delay: calc(var(--start) + 0.16s); }
+  .playing .ic-line--3 { animation-delay: calc(var(--start) + 0.32s); }
+
+  .playing .ic-shackle { animation: icShackle 0.8s ease-in-out var(--start); }
+  .playing .ic-dot { animation: icDot 0.7s ease-in-out calc(var(--start) + 0.3s); }
+  .playing .ic-drop { animation: icDrop 0.8s ease-out var(--start) backwards; }
+  .playing .ic-turn { animation: icTurn 0.9s ease-in-out var(--start); }
+  .playing .ic-hop { animation: icHop 0.75s ease-in-out var(--start); }
+  .playing .ic-send { animation: icSend 0.78s ease-in-out var(--start); }
+  .playing .ic-join { animation: icJoin 0.7s ease-out var(--start) backwards; }
+  .playing .ic-scan { animation: icScan 1s ease-in-out var(--start); }
+  .playing .ic-rise { animation: icRise 0.7s ease-out var(--start) backwards; }
+  .playing .ic-flash { animation: icFlash 0.85s ease-out var(--start); }
+
+  .playing .ic-bar {
+    transform-origin: 50% 100%;
+    animation: icBar 0.6s cubic-bezier(.3,.7,.3,1.25) var(--start) backwards;
+  }
+  .playing .ic-bar--2 { animation-delay: calc(var(--start) + 0.12s); }
+  .playing .ic-bar--3 { animation-delay: calc(var(--start) + 0.24s); }
+
+  /* Workflow stepper: the line draws in, the numbers follow it. */
+  .wf-steps.playing::before {
+    transform-origin: left center;
+    animation: wfLine 1s cubic-bezier(.4,0,.2,1) backwards;
+  }
+  .wf-steps.playing .wf-num { animation: wfPop 0.45s ease-out backwards; }
+  .wf-steps.playing li:nth-child(2) .wf-num { animation-delay: 0.13s; }
+  .wf-steps.playing li:nth-child(3) .wf-num { animation-delay: 0.26s; }
+  .wf-steps.playing li:nth-child(4) .wf-num { animation-delay: 0.39s; }
+  .wf-steps.playing li:nth-child(5) .wf-num { animation-delay: 0.52s; }
+  .wf-steps.playing li:nth-child(6) .wf-num { animation-delay: 0.65s; }
+  .wf-steps.playing li:nth-child(7) .wf-num { animation-delay: 0.78s; }
+}
+
+@keyframes icDraw {
+  from { stroke-dasharray: 1 2; stroke-dashoffset: 1.3; }
+  to   { stroke-dasharray: 1 2; stroke-dashoffset: 0; }
+}
+@keyframes icShackle {
+  30% { transform: translateY(-2.5px); }
+  62% { transform: translateY(0.6px); }
+  80% { transform: translateY(0); }
+}
+@keyframes icDot { 45% { transform: scale(1.7); } }
+@keyframes icDrop {
+  from { transform: translateY(-3.5px); opacity: 0; }
+  55%  { transform: translateY(1px); opacity: 1; }
+  78%  { transform: translateY(-0.5px); }
+}
+@keyframes icTurn {
+  30% { transform: rotate(-22deg); }
+  62% { transform: rotate(10deg); }
+  82% { transform: rotate(-4deg); }
+}
+@keyframes icHop {
+  30% { transform: translateY(-3px); }
+  55% { transform: translateY(0.8px) scale(1.04, 0.96); }
+  78% { transform: translateY(-0.8px); }
+}
+@keyframes icSend {
+  25% { transform: translate(-1px, 1px) rotate(-3deg); }
+  57% { transform: translate(2px, -3px) rotate(5deg); }
+}
+@keyframes icJoin {
+  from { transform: translateX(5px); opacity: 0; }
+  70%  { transform: translateX(-0.6px); opacity: 1; }
+}
+@keyframes icScan {
+  28% { transform: translate(2px, -1.5px); }
+  62% { transform: translate(-1.5px, 1.5px); }
+  85% { transform: translate(0.5px, 0); }
+}
+@keyframes icRise {
+  from { transform: translateY(5px); opacity: 0; }
+  65%  { transform: translateY(-1px); opacity: 1; }
+}
+@keyframes icFlash {
+  0%, 100% { fill: currentColor; fill-opacity: 0; }
+  28% { fill: currentColor; fill-opacity: 0.9; transform: scale(1.12); }
+  46% { fill: currentColor; fill-opacity: 0.15; }
+  62% { fill: currentColor; fill-opacity: 0.7; transform: scale(1.04); }
+}
+@keyframes icBar { from { transform: scaleY(0.2); } }
+@keyframes wfLine { from { transform: scaleX(0); } }
+@keyframes wfPop {
+  from { transform: scale(0.6); opacity: 0.35; }
+  60%  { transform: scale(1.14); opacity: 1; }
+}
+
+/* A band of light crosses a screenshot when the pointer reaches it. The app
+   screens are mostly white, so the band is a cool tint with one bright edge;
+   the image itself is never scaled, the UI text stays sharp. */
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .shot-frame:not(.yt)::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: linear-gradient(113deg,
+      transparent 30%,
+      rgb(148 163 184 / 0.16) 43%,
+      transparent 43.5% 46%,
+      rgb(255 255 255 / 0.55) 46.5% 47.5%,
+      transparent 48% 51%,
+      rgb(148 163 184 / 0.2) 51.5% 53%,
+      transparent 66%);
+    transform: translateX(-100%);
+  }
+  .shot-frame:not(.yt):hover::after,
+  button.shot-frame:focus-visible::after {
+    animation: shotSweep 0.9s cubic-bezier(.22,.55,.28,1);
+  }
+}
+@keyframes shotSweep { to { transform: translateX(100%); } }
+
 /* ==========================================================================
    Hero
    ========================================================================== */

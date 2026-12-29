@@ -205,6 +205,19 @@ that records the request and returns `{"ok": true}`.
 - Mobile behaviour lives in the breakpoint blocks at the bottom of `globals.css`
   (1024 / 768 / 640 / 600 / 480), not in per-component `<style>` tags.
 
+### Motion
+
+- `components/IconMotion.tsx` is mounted once on each home page. It adds `.playing`
+  to every `[data-animate]` element when it scrolls into view (staggered through
+  `--order`) and, for `data-animate="icon"`, again when the card is hovered or
+  focused. The keyframes are in `globals.css` ("Icon motion"); the moving parts are
+  the `ic-*` class names in `lib/icons.tsx`. Icons are complete at rest — an
+  animation may never be what makes an icon or a text readable.
+- `.wf-steps` (`data-animate="once"`) draws its line in on arrival; `.shot-frame`
+  gets a band of light on hover (never a zoom — the UI text stays sharp).
+- Native CSS plus one observer, no library, and everything sits behind
+  `prefers-reduced-motion: no-preference`.
+
 ### Fonts
 
 Self-hosted through `next/font/google` in `app/fonts.ts`; `fontClass` goes on

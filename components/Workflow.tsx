@@ -65,7 +65,7 @@ export default function Workflow() {
           center
         />
 
-        <ol className="wf-steps" role={isStacked ? undefined : 'tablist'} aria-label={isStacked ? undefined : t('title')}>
+        <ol className="wf-steps" data-animate="once" role={isStacked ? undefined : 'tablist'} aria-label={isStacked ? undefined : t('title')}>
           {steps.map((step, i) => (
             <li key={i}>
               <button

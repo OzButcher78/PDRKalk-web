@@ -18,6 +18,7 @@ import Download from '@/components/Download';
 import Contact from '@/components/Contact';
 import Footer from '@/components/Footer';
 import BackToTop from '@/components/BackToTop';
+import IconMotion from '@/components/IconMotion';
 import {FaqJsonLd} from '@/components/JsonLd';
 import {faqItems, type FaqItem} from '@/lib/faq';
 
@@ -57,6 +58,7 @@ export default async function Home({params}: Props) {
       </main>
       <Footer />
       <BackToTop />
+      <IconMotion />
       <FaqJsonLd items={faqItems(faq.raw('items') as FaqItem[])} />
     </>
   );

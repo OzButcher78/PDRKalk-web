@@ -95,7 +95,7 @@ export default function Integrations({showAi = true, locale}: Props = {}) {
               className="card-dark"
               style={{['--accent' as string]: tile.key === 'ai' ? 'var(--blue)' : 'var(--steel)'} as CSSProperties}
             >
-              <div className="icon-tile-dark" aria-hidden>{groupIcons[TILE_ICON[tile.key] ?? 'package']}</div>
+              <div className="icon-tile-dark" data-animate="icon" aria-hidden>{groupIcons[TILE_ICON[tile.key] ?? 'package']}</div>
               <h3 className="t-h3" style={{marginTop: '0.9rem'}}>{tile.title}</h3>
               {tile.badge && (
                 <div className="badge-row" style={{marginTop: '0.5rem'}}>

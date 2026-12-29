@@ -16,6 +16,7 @@ import Download from '@/components/Download';
 import Contact from '@/components/Contact';
 import Footer from '@/components/Footer';
 import BackToTop from '@/components/BackToTop';
+import IconMotion from '@/components/IconMotion';
 import {FaqJsonLd} from '@/components/JsonLd';
 import {faqItems, type FaqItem} from '@/lib/faq';
 import auMessages from '@/messages/au.json';
@@ -48,6 +49,7 @@ export default function AuHome() {
       </main>
       <Footer regions={['au']} basePath="/au/" showPrivacy={false} />
       <BackToTop />
+      <IconMotion />
       <FaqJsonLd items={faqItems(auMessages.faq.items as FaqItem[])} />
     </>
   );

@@ -72,7 +72,7 @@ export default function FeatureGroups({locale}: {locale?: string} = {}) {
                   className="feature-card-mesh fg-card"
                   style={{['--accent' as string]: ACCENTS[group.key] ?? 'var(--red)'} as CSSProperties}
                 >
-                  <div className="feature-icon-tile" aria-hidden>{groupIcons[group.icon]}</div>
+                  <div className="feature-icon-tile" data-animate="icon" aria-hidden>{groupIcons[group.icon]}</div>
 
                   <h3 className="t-h3">{group.heading}</h3>
                   <p className="fg-summary">{group.summary}</p>
