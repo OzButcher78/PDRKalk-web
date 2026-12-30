@@ -1690,7 +1690,7 @@
     "metaTitle": "Confidentialité — PDR Kalk",
     "metaDescription": "Déclaration de confidentialité de PDR Kalk : quelles données personnelles sont traitées lors de la visite du site, d'une demande, d'une commande ou de l'utilisation du logiciel, dans quel but et pendant combien de temps.",
     "title": "Déclaration de confidentialité",
-    "lastUpdated": "Dernière mise à jour : 12 décembre 2026",
+    "lastUpdated": "Dernière mise à jour : 30 décembre 2026",
     "intro": "La présente déclaration décrit les données personnelles que nous traitons lorsque vous visitez pdrkalk.ch, nous contactez, commandez une licence ou utilisez le logiciel PDR Kalk. PDR Kalk traite vos données commerciales, de clients et de facturation localement ; elles ne nous sont pas transmises.",
     "sections": [
       {
@@ -1852,7 +1852,7 @@
               "Une adresse IP tronquée (IPv4 /24, IPv6 /48 — p. ex. 203.0.113.0/24 au lieu de 203.0.113.42)",
               "La version majeure du système d'exploitation (p. ex. « Windows 11 » ou « Android 14 » — aucune donnée user-agent détaillée)",
               "L'horodatage de l'activation",
-              "Après la sélection de région qui suit : la région choisie, sous forme de code pays (par exemple CH, DE ou AT)"
+              "Après la sélection de région qui suit : la région choisie, sous forme de code pays (CH, DE, AT, BE, NL, IT, ES, LV, AU ou AE)"
             ]
           },
           {
@@ -1890,8 +1890,23 @@
         "id": "updates",
         "title": "PDR Kalk : recherche de mises à jour",
         "blocks": [
-          "PDR Kalk vérifie si une nouvelle version est disponible. Pour cela, l'application récupère un petit fichier de version : d'abord auprès de GitHub (GitHub, Inc., États-Unis), à défaut sur notre serveur de mises à jour updates.pdrkalk.ch, exploité chez Cloudflare.",
-          "Pour des raisons techniques, l'adresse IP de votre appareil et des indications sur la version de l'application sont transmises au serveur concerné. Aucune donnée commerciale, de clients ou de facturation n'est transférée. Une mise à jour n'est téléchargée et installée qu'après votre confirmation."
+          "PDR Kalk pour Windows et l'application Android obtenue directement auprès de nous (APK) vérifient si une nouvelle version est disponible. Pour cela, l'application récupère un petit fichier de version : d'abord auprès de GitHub (GitHub, Inc., États-Unis), à défaut sur notre serveur de mises à jour updates.pdrkalk.ch, exploité chez Cloudflare.",
+          "Pour des raisons techniques, l'adresse IP de votre appareil et des indications sur la version de l'application sont transmises au serveur concerné. Aucune donnée commerciale, de clients ou de facturation n'est transférée. Une mise à jour n'est téléchargée et installée qu'après votre confirmation.",
+          "L'application Android obtenue via Google Play ne recherche pas elle-même les mises à jour ; elle est mise à jour par Google Play (voir « PDR Kalk sur Google Play »)."
+        ]
+      },
+      {
+        "id": "google-play",
+        "title": "PDR Kalk sur Google Play",
+        "blocks": [
+          "Si vous obtenez l'application Android via Google Play, le téléchargement, l'installation et les mises à jour passent par Google Play. L'exploitant est Google (Google LLC, 1600 Amphitheatre Parkway, Mountain View, CA 94043, États-Unis ; pour les utilisateurs de l'Espace économique européen et de la Suisse, Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irlande).",
+          "Google traite alors, sous sa propre responsabilité, notamment des informations sur votre compte Google et votre appareil, votre adresse IP ainsi que les opérations d'installation et de mise à jour ; un traitement aux États-Unis ne peut être exclu. Nous n'avons aucune influence sur ce traitement.",
+          "Google ne nous transmet aucune information permettant d'identifier des utilisateurs individuels. Nous voyons des statistiques agrégées, par exemple le nombre d'installations, ainsi que des rapports de plantage techniques sans nom, pour autant que vous ayez autorisé sur votre appareil l'envoi de données de diagnostic à Google. Les avis que vous publiez sur Google Play sont publics et visibles pour nous.",
+          "L'application elle-même se comporte comme décrit dans la présente déclaration : les sections relatives à l'activation de la version d'essai, au scanner optionnel du permis de circulation et à vos données commerciales s'appliquent. Cette version n'effectue aucune recherche de mises à jour propre.",
+          "Informations complémentaires :",
+          {
+            "url": "https://policies.google.com/privacy"
+          }
         ]
       },
       {
@@ -1917,6 +1932,7 @@
         "title": "PDR Kalk : vos données commerciales",
         "blocks": [
           "PDR Kalk enregistre les rapports, les factures ainsi que les données de clients et de véhicules localement sur votre appareil et aux emplacements de stockage que vous configurez vous-même (par exemple un lecteur réseau, un NAS ou un stockage cloud). Nous n'avons aucun accès à ces données et ne collectons aucune donnée d'utilisation.",
+          "PDR Kalk n'utilise l'appareil photo de votre appareil que lorsque vous prenez vous-même une photo ou numérisez un document. Les photos sont enregistrées comme vos autres données commerciales, localement et à vos propres emplacements de stockage. Pour le scanner optionnel du permis de circulation, la section ci-dessus s'applique.",
           "Vous êtes vous-même responsable, au sens du droit de la protection des données, des données personnelles de vos clients, des détenteurs de véhicules, de vos collaborateurs et de vos partenaires, notamment lors de l'envoi d'e-mails, du stockage dans un cloud et de l'utilisation de services d'IA.",
           "Si vous nous envoyez volontairement des documents pour une demande d'assistance (par exemple des captures d'écran ou des journaux), nous les utilisons exclusivement pour traiter cette demande."
         ]

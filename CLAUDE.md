@@ -104,8 +104,10 @@ Rules the prebuild checker enforces:
   is a string (paragraph) or one of `{h}`, `{list}`, `{lines}`, `{email}`, `{url}`
   (`components/LegalDoc.tsx`). Same shape in de/en/fr/it. The privacy notice covers the
   website, both forms (Formspree), the video, the downloads and the app (trial
-  activation, update check, AI scanner): when a third party is added or dropped,
-  update it in all four locales. The section id `ai-privacy` is linked from
+  activation, update check of the Windows app and the direct-download APK, Google
+  Play as a second way to get the Android app, AI scanner, camera): when a third
+  party is added or dropped, update it in all four locales. The trial section lists
+  the app's region codes — add a code there when the app gets a region. The section id `ai-privacy` is linked from
   `Integrations` — keep it. `/au` has neither page (`showPrivacy={false}` hides both links).
 
 A new placeholder goes into `SITE_VALUES` (`lib/interpolate.ts`, if site-wide),

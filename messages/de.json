@@ -1690,7 +1690,7 @@
     "metaTitle": "Datenschutz — PDR Kalk",
     "metaDescription": "Datenschutzerklärung von PDR Kalk: welche Personendaten beim Besuch der Website, bei Anfragen und Bestellungen sowie in der Software bearbeitet werden, wofür und wie lange.",
     "title": "Datenschutzerklärung",
-    "lastUpdated": "Stand: 12. Dezember 2026",
+    "lastUpdated": "Stand: 30. Dezember 2026",
     "intro": "Diese Datenschutzerklärung beschreibt, welche Personendaten wir bearbeiten, wenn Sie die Website pdrkalk.ch besuchen, uns kontaktieren, eine Lizenz bestellen oder die Software PDR Kalk nutzen. PDR Kalk verarbeitet Ihre Geschäfts-, Kunden- und Rechnungsdaten lokal; sie werden nicht an uns übermittelt.",
     "sections": [
       {
@@ -1852,7 +1852,7 @@
               "Verkürzte IP-Adresse (IPv4 /24, IPv6 /48 — z. B. 203.0.113.0/24 statt 203.0.113.42)",
               "Betriebssystem-Hauptversion (z. B. «Windows 11» oder «Android 14» — keine detaillierten User-Agent-Daten)",
               "Zeitstempel der Aktivierung",
-              "Nach der anschliessenden Region-Auswahl: die gewählte Region als Länderkürzel (zum Beispiel CH, DE oder AT)"
+              "Nach der anschliessenden Region-Auswahl: die gewählte Region als Länderkürzel (CH, DE, AT, BE, NL, IT, ES, LV, AU oder AE)"
             ]
           },
           {
@@ -1890,8 +1890,23 @@
         "id": "updates",
         "title": "PDR Kalk: Prüfung auf Updates",
         "blocks": [
-          "PDR Kalk prüft, ob eine neue Version verfügbar ist. Dazu ruft die App eine kleine Versionsdatei ab: zuerst bei GitHub (GitHub, Inc., USA), ersatzweise auf unserem Update-Server updates.pdrkalk.ch, der bei Cloudflare betrieben wird.",
-          "Dabei werden technisch bedingt die IP-Adresse Ihres Geräts und Angaben zur App-Version an den jeweiligen Server übermittelt. Geschäfts-, Kunden- oder Rechnungsdaten werden nicht übertragen. Ein Update wird erst heruntergeladen und installiert, wenn Sie es bestätigen."
+          "PDR Kalk für Windows und die direkt von uns bezogene Android-App (APK) prüfen, ob eine neue Version verfügbar ist. Dazu ruft die App eine kleine Versionsdatei ab: zuerst bei GitHub (GitHub, Inc., USA), ersatzweise auf unserem Update-Server updates.pdrkalk.ch, der bei Cloudflare betrieben wird.",
+          "Dabei werden technisch bedingt die IP-Adresse Ihres Geräts und Angaben zur App-Version an den jeweiligen Server übermittelt. Geschäfts-, Kunden- oder Rechnungsdaten werden nicht übertragen. Ein Update wird erst heruntergeladen und installiert, wenn Sie es bestätigen.",
+          "Die über Google Play bezogene Android-App prüft nicht selbst auf Updates; sie wird über Google Play aktualisiert (siehe «PDR Kalk über Google Play»)."
+        ]
+      },
+      {
+        "id": "google-play",
+        "title": "PDR Kalk über Google Play",
+        "blocks": [
+          "Beziehen Sie die Android-App über Google Play, laufen Download, Installation und Aktualisierung über Google Play. Betreiber ist Google (Google LLC, 1600 Amphitheatre Parkway, Mountain View, CA 94043, USA; für Nutzer im Europäischen Wirtschaftsraum und in der Schweiz Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland).",
+          "Google bearbeitet dabei in eigener Verantwortung insbesondere Angaben zu Ihrem Google-Konto und Ihrem Gerät, Ihre IP-Adresse sowie Installations- und Aktualisierungsvorgänge; eine Bearbeitung in den USA kann nicht ausgeschlossen werden. Auf diese Bearbeitung haben wir keinen Einfluss.",
+          "Von Google erhalten wir keine Angaben, mit denen wir einzelne Nutzer identifizieren könnten. Wir sehen zusammengefasste Statistiken, zum Beispiel die Zahl der Installationen, sowie technische Absturzberichte ohne Namen, sofern Sie auf Ihrem Gerät die Übermittlung von Diagnosedaten an Google erlaubt haben. Bewertungen, die Sie bei Google Play veröffentlichen, sind öffentlich und für uns sichtbar.",
+          "Die App selbst verhält sich wie in dieser Erklärung beschrieben: Es gelten die Abschnitte zur Aktivierung der Testversion, zum optionalen Fahrzeugausweis-Scanner und zu Ihren Geschäftsdaten. Eine eigene Prüfung auf Updates findet in dieser Version nicht statt.",
+          "Weitere Informationen:",
+          {
+            "url": "https://policies.google.com/privacy"
+          }
         ]
       },
       {
@@ -1917,6 +1932,7 @@
         "title": "PDR Kalk: Ihre Geschäftsdaten",
         "blocks": [
           "PDR Kalk speichert Rapporte, Rechnungen, Kunden- und Fahrzeugdaten lokal auf Ihrem Gerät und an den Speicherorten, die Sie selbst einrichten (zum Beispiel Netzlaufwerk, NAS oder Cloud-Speicher). Wir haben keinen Zugriff auf diese Daten und erheben keine Nutzungsdaten.",
+          "Die Kamera Ihres Geräts verwendet PDR Kalk nur, wenn Sie selbst ein Foto aufnehmen oder ein Dokument scannen. Die Fotos werden wie Ihre übrigen Geschäftsdaten lokal und an Ihren eigenen Speicherorten abgelegt. Für den optionalen Fahrzeugausweis-Scanner gilt der Abschnitt oben.",
           "Für die Personendaten Ihrer Kunden, Fahrzeughalter, Mitarbeitenden und Partner sind Sie datenschutzrechtlich selbst verantwortlich, insbesondere beim E-Mail-Versand, bei der Ablage in einer Cloud und bei der Nutzung von KI-Diensten.",
           "Senden Sie uns für eine Supportanfrage freiwillig Unterlagen (zum Beispiel Bildschirmfotos oder Protokolle), verwenden wir diese ausschliesslich zur Bearbeitung dieser Anfrage."
         ]

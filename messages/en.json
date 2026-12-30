@@ -1690,7 +1690,7 @@
     "metaTitle": "Privacy | PDR Kalk",
     "metaDescription": "PDR Kalk privacy notice: which personal data is processed when you visit the website, send an enquiry, order a licence or use the software, why, and for how long.",
     "title": "Privacy notice",
-    "lastUpdated": "Last updated: 12 December 2026",
+    "lastUpdated": "Last updated: 30 December 2026",
     "intro": "This privacy notice describes which personal data we process when you visit pdrkalk.ch, contact us, order a licence or use the PDR Kalk software. PDR Kalk processes your business, customer and invoice data locally; it is not transmitted to us.",
     "sections": [
       {
@@ -1852,7 +1852,7 @@
               "A truncated IP address (IPv4 /24, IPv6 /48 — e.g. 203.0.113.0/24 instead of 203.0.113.42)",
               "Operating system major version (e.g. “Windows 11” or “Android 14” — no detailed user-agent data)",
               "Timestamp of the activation",
-              "After the subsequent region selection: the chosen region as a country code (for example CH, DE or AT)"
+              "After the subsequent region selection: the chosen region as a country code (CH, DE, AT, BE, NL, IT, ES, LV, AU or AE)"
             ]
           },
           {
@@ -1890,8 +1890,23 @@
         "id": "updates",
         "title": "PDR Kalk: checking for updates",
         "blocks": [
-          "PDR Kalk checks whether a new version is available. To do so, the app retrieves a small version file: first from GitHub (GitHub, Inc., USA) and, as a fallback, from our update server updates.pdrkalk.ch, which runs at Cloudflare.",
-          "For technical reasons the IP address of your device and details of the app version are transmitted to that server. No business, customer or invoice data is transferred. An update is downloaded and installed only once you confirm it."
+          "PDR Kalk for Windows and the Android app obtained directly from us (APK) check whether a new version is available. To do so, the app retrieves a small version file: first from GitHub (GitHub, Inc., USA) and, as a fallback, from our update server updates.pdrkalk.ch, which runs at Cloudflare.",
+          "For technical reasons the IP address of your device and details of the app version are transmitted to that server. No business, customer or invoice data is transferred. An update is downloaded and installed only once you confirm it.",
+          "The Android app obtained through Google Play does not check for updates itself; it is updated through Google Play (see “PDR Kalk on Google Play”)."
+        ]
+      },
+      {
+        "id": "google-play",
+        "title": "PDR Kalk on Google Play",
+        "blocks": [
+          "If you obtain the Android app through Google Play, download, installation and updates run through Google Play. The operator is Google (Google LLC, 1600 Amphitheatre Parkway, Mountain View, CA 94043, USA; for users in the European Economic Area and Switzerland Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland).",
+          "In doing so Google processes, under its own responsibility, in particular details of your Google account and your device, your IP address and installation and update events; processing in the USA cannot be ruled out. We have no influence on this processing.",
+          "We receive no information from Google that would allow us to identify individual users. We see aggregated statistics, for example the number of installations, and technical crash reports without names, provided you have allowed your device to send diagnostic data to Google. Reviews you publish on Google Play are public and visible to us.",
+          "The app itself behaves as described in this notice: the sections on trial activation, the optional vehicle-document scanner and your business data apply. This version does not carry out an update check of its own.",
+          "More information:",
+          {
+            "url": "https://policies.google.com/privacy"
+          }
         ]
       },
       {
@@ -1917,6 +1932,7 @@
         "title": "PDR Kalk: your business data",
         "blocks": [
           "PDR Kalk stores reports, invoices, customer and vehicle data locally on your device and in the storage locations you set up yourself (for example a network drive, a NAS or cloud storage). We have no access to this data and collect no usage data.",
+          "PDR Kalk uses your device's camera only when you take a photo or scan a document yourself. The photos are stored like your other business data, locally and in your own storage locations. The section above applies to the optional vehicle-document scanner.",
           "You are the controller for the personal data of your customers, vehicle owners, employees and partners, in particular when sending email, storing data in a cloud and using AI services.",
           "If you voluntarily send us material for a support request (for example screenshots or logs), we use it solely to handle that request."
         ]
