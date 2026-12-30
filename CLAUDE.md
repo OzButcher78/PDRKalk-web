@@ -36,7 +36,8 @@ unless the redirect itself is meant to change.
 |---|---|
 | `/de/ /en/ /fr/ /it/` | `app/[locale]/page.tsx` |
 | `/au/` | `app/au/page.tsx` — standalone, **not** a routing locale |
-| `/{locale}/privacy/` | `app/[locale]/privacy/page.tsx` → `components/LegalDoc.tsx` (copy: `privacy.sections`) |
+| `/{locale}/privacy/` | `app/[locale]/privacy/page.tsx` → `components/PrivacyDoc.tsx` → `components/LegalDoc.tsx` (copy: `privacy.sections`) |
+| `/{locale}/privacy/app/` | `app/[locale]/privacy/app/page.tsx` — the same notice with no navigation, footer or link into the site; the Google Play app and listing link here (Google forbids a page that leads to the order form). noindex, not in the sitemap; the audit fails on any site link |
 | `/{locale}/imprint/` | `app/[locale]/imprint/page.tsx` → `components/LegalDoc.tsx` (copy: `imprint.sections`) |
 | `/{locale}/terms/` | `app/[locale]/terms/page.tsx` → `components/Terms.tsx` (copy: `terms` namespace; PDF link from `TERMS_PDF`) |
 | `/au/terms/` | `app/au/terms/page.tsx` — static metadata from `au.json`, its own clause set (AUD, GST, Australian Consumer Law) |

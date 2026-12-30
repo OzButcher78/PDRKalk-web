@@ -1,10 +1,9 @@
 import type {Metadata} from 'next';
-import {useTranslations} from 'next-intl';
 import {getTranslations, setRequestLocale} from 'next-intl/server';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import BackToTop from '@/components/BackToTop';
-import LegalDoc, {type LegalSection} from '@/components/LegalDoc';
+import PrivacyDoc from '@/components/PrivacyDoc';
 import {routing} from '@/i18n/routing';
 import {pageMetadata} from '@/lib/seo';
 
@@ -44,28 +43,10 @@ export default async function PrivacyPage({params}: Props) {
           padding: '4rem 1.5rem 6rem',
         }}
       >
-        <PrivacyContent />
+        <PrivacyDoc />
       </main>
       <Footer />
       <BackToTop />
     </>
-  );
-}
-
-/**
- * The notice covers the website, the contact and order forms and the app
- * (trial activation, update check, optional AI scanner). The section with the
- * id `ai-privacy` is linked from the Integrations block — keep that id.
- */
-function PrivacyContent() {
-  const t = useTranslations('privacy');
-
-  return (
-    <LegalDoc
-      title={t('title')}
-      lastUpdated={t('lastUpdated')}
-      intro={t('intro')}
-      sections={t.raw('sections') as LegalSection[]}
-    />
   );
 }

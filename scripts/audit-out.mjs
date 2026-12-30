@@ -240,6 +240,22 @@ for (const file of htmlFiles) {
     }
   }
 
+  // --- the plain privacy page (linked from the Google Play app and listing):
+  // nothing on it may lead into the website, because the site reaches the
+  // order form. Allowed: the same page in the other languages, external
+  // addresses and mailto.
+  if (/^\/(de|en|fr|it)\/privacy\/app\/$/.test(url)) {
+    for (const m of html.matchAll(/<a\b[^>]*href="([^"]+)"/g)) {
+      const href = m[1];
+      if (/^(https?:|mailto:)/.test(href)) {
+        if (/^https?:\/\/(www\.)?pdrkalk\.ch/.test(href)) err(`${name}: the plain privacy page links into the website (${href})`);
+        continue;
+      }
+      if (!/^\/(de|en|fr|it)\/privacy\/app\/$/.test(href)) err(`${name}: the plain privacy page links into the website (${href})`);
+    }
+    if (/<form\b/.test(html)) err(`${name}: the plain privacy page must not carry a form`);
+    if (!/<meta name="robots" content="noindex/.test(html)) err(`${name}: the plain privacy page must be noindex`);
+  }
   // --- internal links resolve
   const refs = [
     ...[...html.matchAll(/<a\b[^>]*href="([^"]+)"/g)].map(m => m[1]),
@@ -297,6 +313,7 @@ else {
   }
   for (const url of pageUrls) {
     if (url === '/' || url.startsWith('/_')) continue;
+    if (url.endsWith('/privacy/app/')) continue; // noindex copy of the notice, deliberately absent
     if (!locs.includes(url)) warn(`page ${url} is not in the sitemap`);
   }
 }
